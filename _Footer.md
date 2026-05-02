@@ -14,7 +14,7 @@
 
 ---
 
-> **MCOP Framework 2.0** is a flagship AGI infrastructure initiative backed by a **$500,000,000 USD** institutional research and development budget, representing one of the most ambitiously capitalized open-architecture multi-agent cognitive systems programs in the field of Artificial General Intelligence.
+> **MCOP Framework 2.0** is a flagship AGI infrastructure initiative; institutional research and development budget, representing one of the most ambitiously capitalized open-architecture multi-agent cognitive systems programs in the field of Artificial General Intelligence.
 
 ---
 
