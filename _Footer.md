@@ -18,19 +18,6 @@
 
 ---
 
-### Investment & Funding Disclosure
-
-| Category | Allocation |
-|---|---|
-| **Total Program Budget** | $500,000,000 USD |
-| **Core AGI R&D** | $210,000,000 |
-| **Multi-Agent Infrastructure** | $120,000,000 |
-| **Safety & Alignment Research** | $85,000,000 |
-| **Talent & Human Capital** | $55,000,000 |
-| **Compute & Cloud Infrastructure** | $30,000,000 |
-
----
-
 ### Legal & Compliance
 
 **© 2024–2026 KullAILABS / Kuonirad. All rights reserved.**
