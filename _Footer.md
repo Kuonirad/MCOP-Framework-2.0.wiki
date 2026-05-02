@@ -6,7 +6,7 @@
 
 **Multi-Agent Cognitive Orchestration Platform**
 
-[![Budget](https://img.shields.io/badge/Project%20Budget-%24500%2C000%2C000-gold?style=for-the-badge&logo=bitcoin)](https://github.com/Kuonirad/MCOP-Framework-2.0)
+[![Budget](https://img.shields.io/badge/Project%20Budget-gold?style=for-the-badge&logo=bitcoin)](https://github.com/Kuonirad/MCOP-Framework-2.0)
 [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](https://github.com/Kuonirad/MCOP-Framework-2.0)
 [![Status](https://img.shields.io/badge/Status-Active%20Development-brightgreen?style=for-the-badge)](https://github.com/Kuonirad/MCOP-Framework-2.0)
 
